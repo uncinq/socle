@@ -52,7 +52,6 @@
     --color-background-muted-hover: var(--color-gray-800); /* $secondary_light */
     --color-border: var(--color-gray-700); /* $border-color */
     --color-heading: var(--color-white); /* $headings-color */
-    --color-shadow: var(--color-white); /* a shadow on a dark ground is light */
     --color-text: var(--color-white); /* $body-color */
     --color-text-disabled: var(--color-gray-600);
     --color-text-hover: var(--color-white);
